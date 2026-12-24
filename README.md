@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in operations and supply chain. A narrow left column holds skills, certifications and languages, and the wide right column carries education, internships with a short process-improved line, live projects and positions of responsibility. Condensed headings in deep rust over steel-grey text, and the header closes up neatly when the photo is hidden.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for fresh MBA and PGDM graduates in operations and supply chain.
+
+## Keywords
+
+Floorplan resume template, Floorplan resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
